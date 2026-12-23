@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BRB Mediaa | Social media strategy and production, Pune</title>
+<meta name="claude:search" content="Home page design for BRB Mediaa, a social media strategy and production team in Pune. Yellow and black, with a hanging Be Right Back sign that shows whether the team is in, and a board where visitors split jobs between their team and BRB. Links to Instagram and LinkedIn. Landing page, agency website, front-end prototype.">
+<meta name="description" content="Social media strategy and production from one team in Pune. BRB Mediaa plans, scripts, shoots and edits. Take the whole job, or just the part you’re missing.">
+<meta property="og:title" content="We plan it. We shoot it. Take one or both.">
+<meta property="og:description" content="Social media strategy and production from BRB Mediaa, Pune.">
+<meta property="og:image" content="https://brbmediaa-stack.github.io/BRB/assets/share.png">
+<meta property="og:url" content="https://brbmediaa-stack.github.io/BRB/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/touch-icon.png">
+<link rel="preload" href="fonts/league-gothic-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- 1. TOP BAR -->
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="bar-logo" href="#main" aria-label="BRB Mediaa, top of page"><img src="assets/brb-wordmark-on-black.svg" alt="" width="55" height="44"><span>BRB Mediaa</span></a>
+    <nav id="menu" class="menu" aria-label="Main">
+      <a href="#split">Split the work</a>
+      <a href="#services">What we do</a>
+      <a href="#work">Work</a>
+      <a href="#start">How it starts</a>
+      <a href="#team">Team</a>
+      <p class="menu-social">
+        <a data-social="instagram" href="https://www.instagram.com/brb.mediaa/">Instagram</a>
+        <a data-social="linkedin" href="https://www.linkedin.com/company/brb-mediaa/">LinkedIn</a>
+        <a data-social="youtube" href="https://www.youtube.com/" hidden>YouTube</a>
+      </p>
+    </nav>
+    <a class="btn btn-yellow bar-cta" data-wa href="https://wa.me/919209511360">WhatsApp us</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 2. HERO -->
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <h1>We plan it.<br>We shoot it.<br>Take one<br>or both.</h1>
+      <p class="lead">BRB Mediaa is a social media team in Pune. We do the strategy, scripts and calendar, and we do the shoots and the editing. Give us the whole job, or just the part you’re missing.</p>
+      <div class="btns">
+        <a class="btn btn-black" data-wa href="https://wa.me/919209511360">WhatsApp us</a>
+        <a class="btn btn-line" href="#split">Split the work with us</a>
+      </div>
+      <p class="follow">Find us on
+        <a data-social="instagram" href="https://www.instagram.com/brb.mediaa/">Instagram</a>
+        <a data-social="linkedin" href="https://www.linkedin.com/company/brb-mediaa/">LinkedIn</a>
+        <a data-social="youtube" href="https://www.youtube.com/" hidden>YouTube</a>
+      </p>
+    </div>
+    <div class="hang">
+      <svg class="string" viewBox="0 0 440 122" aria-hidden="true"><path d="M220 4L74 121M220 4L366 121" fill="none" stroke="#000" stroke-width="5"/><circle cx="220" cy="6" r="9" fill="#000"/></svg>
+      <button class="sign" type="button" data-side="out">
+        <span class="face face-out">
+          <img src="assets/brb-logo.svg" alt="Be right back" width="260" height="277">
+          <span class="when"><svg class="clock" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="35" fill="#F3FF00" stroke="#000" stroke-width="6"/><path class="hand-h" d="M40 42V24" stroke="#000" stroke-width="6" stroke-linecap="round"/><path class="hand-m" d="M40 42V15" stroke="#000" stroke-width="4" stroke-linecap="round"/></svg><b data-out>Leave a message</b></span>
+        </span>
+        <span class="face face-in"><span class="big">We’re in</span><b data-in>Come say hi</b></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- 3. SPLIT THE WORK -->
+<section id="split" class="split doodle">
+  <div class="wrap split-in">
+    <div class="split-copy">
+      <h2>Split the work with us</h2>
+      <p class="lead">Hand us everything, or keep the parts your team already does well. Tap a job to move it to the other side.</p>
+      <div class="split-sum" aria-live="polite">
+        <p data-sum><b>Your team</b> designs and posts. <b>We</b> plan, write, shoot, edit, run the ads and check what worked.</p>
+        <p class="small" data-note>We shoot in and around Pune. Strategy works from anywhere in India.</p>
+      </div>
+      <a class="btn btn-yellow" data-split href="https://wa.me/919209511360">Send this split on WhatsApp</a>
+    </div>
+    <div class="board" role="group" aria-label="Who does what">
+      <div class="board-head"><span>Your team</span><span>BRB</span></div>
+      <!-- data-us="1" means BRB does it. The page works from these attributes. -->
+      <button class="task" role="switch" data-us="1" data-they="plans" data-we="plan">Plan the month</button>
+      <button class="task" role="switch" data-us="1" data-they="writes" data-we="write">Write the scripts</button>
+      <button class="task" role="switch" data-us="1" data-they="shoots" data-we="shoot">Shoot</button>
+      <button class="task" role="switch" data-us="1" data-they="edits" data-we="edit">Edit</button>
+      <button class="task" role="switch" data-us="0" data-they="designs" data-we="design">Design the posts</button>
+      <button class="task" role="switch" data-us="0" data-they="posts" data-we="post">Post</button>
+      <button class="task" role="switch" data-us="1" data-they="runs the ads" data-we="run the ads">Run the ads</button>
+      <button class="task" role="switch" data-us="1" data-they="checks what worked" data-we="check what worked">Check what worked</button>
+    </div>
+  </div>
+</section>
+
+<!-- 4. SERVICES -->
+<section id="services" class="services">
+  <div class="wrap">
+    <h2>What we do</h2>
+    <div class="halves">
+      <div>
+        <h3>We plan it</h3>
+        <dl>
+          <div><dt>Strategy</dt><dd>What to say, who to say it to and what to make this month. You get a content plan, scripts, a calendar and a regular review.</dd></div>
+          <div><dt>Management</dt><dd>We run the page for you: posting, captions, post design, cover art, and highlights that make sense to a stranger.</dd></div>
+          <div><dt>Meta ads</dt><dd>What to run, who should see it, and what to change after the first week.</dd></div>
+        </dl>
+      </div>
+      <div>
+        <h3>We make it</h3>
+        <dl>
+          <div><dt>Shoots</dt><dd>Reels, talking-head videos and vlogs, in and around Pune. We bring the script, the cameras and the shot list.</dd></div>
+          <div><dt>Editing</dt><dd>Our footage or yours. You get reels or long-form YouTube videos in one consistent style.</dd></div>
+          <div><dt>Ad shoots</dt><dd>Planned and priced one at a time, because no two are the same job.</dd></div>
+        </dl>
+      </div>
+    </div>
+    <p class="also">We also build light, quick websites. You’re on one.</p>
+  </div>
+</section>
+
+<!-- 5. WORK -->
+<section id="work" class="work doodle">
+  <div class="wrap">
+    <h2>What we’ve worked on</h2>
+    <div class="jobs">
+      <article class="job job-wide">
+        <div class="pic"><img src="assets/work-pageant.svg" alt="" width="560" height="380" loading="lazy"></div>
+        <div class="txt"><h3>VogueStar</h3><p class="role">Strategy partner</p><p>A beauty pageant with its own production team. They shoot. We plan the campaign and the content leading up to the Grand Finale, and sit down with their team every week to go over it.</p></div>
+      </article>
+      <article class="job">
+        <div class="pic"><img src="assets/work-interiors.svg" alt="" width="560" height="380" loading="lazy"></div>
+        <div class="txt"><h3>Jivah Projects</h3><p class="role">Content and production</p><p>An interiors company in Pune. We make their talking-head reels and LinkedIn posts, and wrote the shoot guide they use on site.</p></div>
+      </article>
+      <article class="job">
+        <div class="pic"><img src="assets/work-course.svg" alt="" width="560" height="380" loading="lazy"></div>
+        <div class="txt"><h3>An IT-training company</h3><p class="role">Editing</p><p>One hundred raw live classes, edited into course videos that look like they belong to the same course.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 6. THE PROMISE WE DON'T MAKE -->
+<section class="promise">
+  <div class="wrap promise-in">
+    <h2>We won’t promise you’ll go viral</h2>
+    <div>
+      <p class="lead">Nobody can promise that. What we can promise is how we work.</p>
+      <ul>
+        <li>You’ll know the reason behind every idea, not just the idea.</li>
+        <li>If something isn’t working, you’ll hear it from us first.</li>
+        <li>Your accounts and your ad budget stay in your hands.</li>
+        <li>We won’t wave follower counts at you and call it proof.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 7. HOW IT STARTS -->
+<section id="start" class="start">
+  <div class="wrap">
+    <h2>How it starts</h2>
+    <ol>
+      <li><h3>You message us</h3><p>Tell us what you sell and where you’re stuck. A voice note is fine.</p></li>
+      <li><h3>We look first</h3><p>We take a day or two to study the job before we quote anything.</p></li>
+      <li><h3>You get options</h3><p>What we’d do, what it costs and what isn’t included, in writing.</p></li>
+      <li><h3>We get going</h3><p>Plan, make, review. Then we change whatever isn’t working and go again.</p></li>
+    </ol>
+    <div class="faq">
+      <h3>Quick answers</h3>
+      <div>
+      <details open><summary>We don’t have a video team. Can you do all of it?</summary><p>Yes. We plan it, write it, shoot it and edit it, as long as the shoot is in or around Pune.</p></details>
+      <details><summary>We already have a video team. Do we still need you?</summary><p>Probably for the plan. Your team keeps shooting. We give them something worth shooting, and tell them what to change next time.</p></details>
+      <details><summary>We’re not in Pune. Is that a problem?</summary><p>Not for strategy or editing. If you’re too far for us to shoot, we plan it and your side films it. Any travel we do is charged at what it actually costs.</p></details>
+      <details><summary>Does your fee include the ad budget?</summary><p>No. You pay the platform directly and keep control of the spend. Our fee covers the work.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. TEAM -->
+<section id="team" class="team doodle">
+  <div class="wrap">
+    <h2>Who you’ll talk to</h2>
+    <ul>
+      <li><div class="pic"><img src="assets/team-plan.svg" alt="" width="240" height="200" loading="lazy"></div><h3>Areen Pathak</h3><p class="role">Co-founder and CEO</p><p>Works out what you should be saying, and to whom.</p></li>
+      <li><div class="pic"><img src="assets/team-build.svg" alt="" width="240" height="200" loading="lazy"></div><h3>Archit</h3><p class="role">Co-founder</p><p>Looks after the technical side and keeps the numbers honest.</p></li>
+      <li><div class="pic"><img src="assets/team-shoot.svg" alt="" width="240" height="200" loading="lazy"></div><h3>Nirjara</h3><p class="role">Creative Head</p><p>Decides how it looks and feels once it’s on screen.</p></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<!-- 9. CONTACT + FOOTER -->
+<footer id="contact" class="contact">
+  <div class="wrap">
+    <div class="contact-in">
+      <h2>Tell us where you’re stuck</h2>
+      <div class="ways">
+        <a class="btn btn-yellow btn-big" data-wa href="https://wa.me/919209511360">WhatsApp us</a>
+        <dl>
+          <div><dt>Call</dt><dd><a href="tel:+919209511360">+91 92095 11360</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:brb.mediaa@gmail.com">brb.mediaa@gmail.com</a></dd></div>
+        </dl>
+        <h3>See what we’re up to</h3>
+        <div class="btns">
+          <a class="btn btn-ghost" data-social="instagram" href="https://www.instagram.com/brb.mediaa/">Instagram</a>
+          <a class="btn btn-ghost" data-social="linkedin" href="https://www.linkedin.com/company/brb-mediaa/">LinkedIn</a>
+          <a class="btn btn-ghost" data-social="youtube" href="https://www.youtube.com/" hidden>YouTube</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot"><img src="assets/brb-wordmark-on-black.svg" alt="BRB" width="100" height="80"><p>Be . Right . Back</p><p>© <span data-year>2026</span> BRB Mediaa, Pune, India</p></div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
